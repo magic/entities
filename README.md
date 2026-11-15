@@ -140,6 +140,7 @@ update dependencies
 
 ##### 0.0.19
 
+- add types exports
 - add npm run tsc, tsc:test, lint and check tasks
 - add @magic/lint
 - update dependencies
