@@ -1,11 +1,34 @@
 {
   "name": "@magic/entities",
   "version": "0.0.18",
-  "author": "Wizards & Witches",
   "description": "exports most html entities and utility functions.",
-  "license": "AGPL-3.0",
+  "keywords": [
+    "entities",
+    "html",
+    "magic"
+  ],
   "homepage": "https://magic.github.io/entities",
+  "bugs": {
+    "url": "https://github.com/magic/entities/issues"
+  },
+  "license": "AGPL-3.0",
+  "author": "Wizards & Witches",
+  "contributors": [
+    {
+      "name": "jascha ehrenreich",
+      "github": "jaeh"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/magic/entities.git"
+  },
+  "files": [
+    "src",
+    "types"
+  ],
   "type": "module",
+  "main": "src/index.js",
   "scripts": {
     "start": "t -p",
     "build": "npm run test && tsc && npm run format",
@@ -16,22 +39,6 @@
     "test": "t --exclude docs example config.js",
     "calls": "calls"
   },
-  "files": [
-    "src",
-    "types"
-  ],
-  "engines": {
-    "node": ">=14.15.4"
-  },
-  "engineStrict": true,
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/magic/entities.git"
-  },
-  "bugs": {
-    "url": "https://github.com/magic/entities/issues"
-  },
-  "main": "src/index.js",
   "dependencies": {
     "@magic/types": "0.1.41"
   },
@@ -41,15 +48,8 @@
     "@magic/test": "0.3.55",
     "typescript": "npm:@typescript/typescript6"
   },
-  "keywords": [
-    "html",
-    "entities",
-    "magic"
-  ],
-  "contributors": [
-    {
-      "name": "jascha ehrenreich",
-      "github": "jaeh"
-    }
-  ]
+  "engines": {
+    "node": ">=14.15.4"
+  },
+  "engineStrict": true
 }
