@@ -33,12 +33,13 @@
   },
   "main": "src/index.js",
   "dependencies": {
-    "@magic/types": "0.1.38"
+    "@magic/types": "0.1.41"
   },
   "devDependencies": {
-    "@magic/format": "0.0.74",
-    "@magic/test": "0.3.21",
-    "typescript": "6.0.3"
+    "@magic/format": "0.0.79",
+    "@magic/lint": "0.0.5",
+    "@magic/test": "0.3.55",
+    "typescript": "npm:@typescript/typescript6"
   },
   "keywords": [
     "html",
