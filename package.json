@@ -33,11 +33,12 @@
     "start": "t -p",
     "build": "npm run test && tsc && npm run format",
     "prepublishOnly": "npm run build",
-    "lint": "npm run lint:types",
-    "lint:types": "tsc --noEmit",
+    "lint": "lint",
+    "tsc": "tsc --noEmit",
+    "tsc:test": "tsc --noEmit -p tsconfig.test.json",
+    "check": "npm run tsc && npm run tsc:test && npm run lint",
     "format": "f -w --exclude docs",
-    "test": "t --exclude docs example config.js",
-    "calls": "calls"
+    "test": "t --exclude docs example config.js"
   },
   "dependencies": {
     "@magic/types": "0.1.41"
