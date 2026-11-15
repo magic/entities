@@ -1,6 +1,6 @@
 {
   "name": "@magic/entities",
-  "version": "0.0.18",
+  "version": "0.0.19",
   "description": "exports most html entities and utility functions.",
   "keywords": [
     "entities",
