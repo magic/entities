@@ -138,6 +138,12 @@ update dependencies
 
 - update dependencies
 
-##### 0.0.19 - unreleased
+##### 0.0.19
+
+- add npm run tsc, tsc:test, lint and check tasks
+- add @magic/lint
+- update dependencies
+
+##### 0.0.20 - unreleased
 
 ...
