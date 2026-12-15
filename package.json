@@ -48,12 +48,12 @@
     "test": "t"
   },
   "dependencies": {
-    "@magic/types": "0.1.42"
+    "@magic/types": "0.1.43"
   },
   "devDependencies": {
-    "@magic/format": "0.0.79",
-    "@magic/lint": "0.0.5",
-    "@magic/test": "0.3.57",
+    "@magic/format": "0.0.86",
+    "@magic/lint": "0.0.9",
+    "@magic/test": "0.3.66",
     "typescript": "npm:@typescript/typescript6"
   },
   "engines": {
