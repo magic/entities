@@ -1,4 +1,5 @@
 import { is } from '@magic/test'
+
 import defaultEntities, { entities, isEntity, entityFromId } from '../src/index.js'
 
 export default [
